@@ -12,7 +12,7 @@ I'm passionate about building projects, learning new technologies, and developin
 
 🚀 Check out my personal portfolio:
 
-"🔗 Visit My Portfolio" (C:/Users/punny/OneDrive/Documents/Punnya_Ranjith_Portfolio/Punnya_Ranjith_Portfolioo/punnya_portfolio/index.html)
+"🔗 Visit My Portfolio" (C:/Users/punny/OneDrive/Documents/Punnya_Ranjith_Portfolio/index.html)
 
 ---
 
